@@ -1,0 +1,7 @@
+order_id,customer_name,city,product,quantity,unit_price
+1001,Ahamed,Colombo,Laptop,1,250000
+1002,Kamal,Kandy,Mobile,2,85000
+1003,Nimal,Galle,Monitor,1,45000
+1004,Sara,Colombo,Keyboard,3,5000
+1005,Ravi,Jaffna,Mouse,2,2500
+
